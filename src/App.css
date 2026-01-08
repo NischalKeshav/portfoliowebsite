@@ -1,0 +1,7 @@
+#root {
+  --color-blue: 100, 149, 237;
+  --color-green: 34, 139, 34;
+}
+.font-cinzel {
+  font-family: 'Cinzel', serif;
+}

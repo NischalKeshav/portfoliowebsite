@@ -1,0 +1,23 @@
+.hero{
+	height:100vh;
+	position:relative;
+	background-image: url("/frierentown.png");
+	background-size: cover;
+}
+.hero_title,
+h1{ 
+	display: block;
+	position:relative;
+	background: rgb(var(--color-blue));
+	background: linear-gradient(0deg, rgba(var(--color-blue),1) 0%, rgba(var(--color-green),1) 100%);
+	-webkit-background-clip: text;
+	background-clip: text;
+	-webkit-text-fill-color: transparent;
+	font-size: min(5vw,60px);
+	letter-spacing: 0.045em;
+	line-height: 1;
+	position:absolute;
+	left:10%;
+	top:40vh;
+	font-family: 'Cinzel', serif;
+}
